@@ -17,10 +17,10 @@
 
 ### 👨‍💻 About Me
 
-- 💻 Full Stack Developer with **8 months of professional experience**
+- 💻 Full Stack Developer with **1 year of professional experience**
 - 🔨 Currently building **NextMove**, a multiplayer chess platform
 - ⚡ Experienced in building **REST APIs, real-time applications, and scalable backend systems**
-- 🧠 Currently learning more about **system design, performance optimization, and cloud deployment**
+- 🧠 Currently learning more about **agentic ai and cloud deployment**
 - 🚀 Worked with **Redis and BullMQ** for caching, queues, and background jobs
 - ☁️ Experience deploying Node.js applications on **AWS EC2**
 - 📍 Based in **Hanumangarh, Rajasthan**
@@ -112,7 +112,6 @@ A scalable multiplayer chess application with real-time gameplay and matchmaking
 - Rating-based matchmaking and multiple time controls
 - Player reconnection and game state recovery
 - ELO rating system
-- Backend built using **Node.js & Express.js**
 
 ---
 
@@ -142,18 +141,6 @@ A scalable multiplayer chess application with real-time gameplay and matchmaking
 
 ---
 
-#### 📧 ColdMailPro
-**Bulk Cold Email Platform**
-
-- CSV-based contact upload
-- Personalized email generation
-- Bulk email sending
-- Email automation workflows
-
-🔗 [Live Project](https://coldmailpro.vercel.app)
-
----
-
 ### 💼 Professional Experience
 
 **Full Stack Developer — MySathi Pvt Tech LTD**  
@@ -164,6 +151,15 @@ A scalable multiplayer chess application with real-time gameplay and matchmaking
 - Designed and implemented REST APIs
 - Worked on backend architecture and database optimization
 - Integrated **Redis and BullMQ** for caching and background task processing
+
+---
+
+**Full Stack Developer — FlowChanger Digital Marketing Company**  
+*October 2024 – February 2025*
+
+- Built scalable CRM web applications using **React.js, Node.js, Prisma, and PostgreSQL**
+- Designed and implemented **RESTful APIs** and integrated them with the React frontend
+- Handled both **frontend and backend deployment**
 
 ---
 
