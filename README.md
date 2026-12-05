@@ -113,6 +113,8 @@ A scalable multiplayer chess application with real-time gameplay and matchmaking
 - Player reconnection and game state recovery
 - ELO rating system
 
+  🔗 [Live Project](https://workpilot.vercel.app)
+
 ---
 
 #### 🔧 WorkPilot
@@ -125,7 +127,7 @@ A scalable multiplayer chess application with real-time gameplay and matchmaking
 - Project and team management
 - Collaborative workflows
 
-🔗 [Live Project](https://workpilot.vercel.app)
+🔗 [Live Project](https://nextmovegame.vercel.app)
 
 ---
 
